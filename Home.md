@@ -6,5 +6,5 @@ Connect to our server via our IP address `TownyOasis.xyz`, also make sure you ha
 
 ### Creating Towns
 ***
-In order to create a town you will need to have $15,000. Make sure you stand at the area you want your town spawn to be before running the command. When you're ready you can use the command _/t new [Town Name]_ 
+In order to create a town you will need to have $15,000. Make sure you stand at the area you want your town spawn to be before running the command. When you're ready you can use the command **_/t new [Town Name]_ **
 

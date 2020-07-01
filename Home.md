@@ -1,7 +1,10 @@
 ### Important Links
 `Server IP: TownyOasis.xyz`
+
 [Rules](https://tinyurl.com/TownyOasisRules)
+
 [Discord Server](https://discord.gg/nnMnz8f)
+
 [Map](http://townyoasis.xyz:4044/)
 
 

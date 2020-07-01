@@ -1,3 +1,10 @@
+### Important Links
+`Server IP: TownyOasis.xyz`
+[Rules](https://tinyurl.com/TownyOasisRules)
+[Discord Server](https://discord.gg/nnMnz8f)
+[Map](http://townyoasis.xyz:4044/)
+
+
 ### Getting Started
 ***
 Towny Oasis is a geopolitical sandbox server with an 1:2000 sized earth map. This wiki page will help you get started on your new adventure!

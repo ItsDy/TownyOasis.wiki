@@ -20,4 +20,10 @@ Towns will be deleted after all members of the town is inactive for 40 days.
 
 ### Joining/Creating A Nation
 ***
+A nation is basically a group of towns with one town set as the capital. Joining a nation can give towns benefits like getting more claim blocks, being able to travel to other towns within the nation, etc. 
 
+In order to create a nation, your town's bank must have at least $50,000. Execute the command `/n new [nation name]` your town will automatically become the nation's capital and you will be the king. Make sure your nation is named after a real-life country and not a fictional name. You also cannot name your town after union names or alliances (EU, Nato, etc).
+
+### Support
+***
+To get support or appeal a punishment, join our discord server and create a ticket in the support channel. We'll get back to you as soon as we can!

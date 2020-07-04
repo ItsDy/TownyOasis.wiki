@@ -36,7 +36,3 @@ In order to create a nation, your town's bank must have at least $50,000. Execut
 ### Support
 ***
 To get support or appeal a punishment, join our discord server and create a ticket in the support channel. We'll get back to you as soon as we can!
-
-### Plugin Help
-***
-Coming Soon!

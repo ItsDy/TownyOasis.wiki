@@ -11,7 +11,7 @@
 ### Getting Started
 ***
 Towny Oasis is a geopolitical sandbox server with an 1:2000 sized earth map. This wiki page will help you get started on your new adventure!
-Connect to our server via our IP address `TownyOasis.xyz`, also make sure you have joined our [Discord Server](https://discord.gg/nnMnz8f) and you can find yourself on our map at `[http://townyoasis.xyz:4044/](http://townyoasis.xyz:4044/)`. 
+Connect to our server via our IP address `TownyOasis.xyz`, also make sure you have joined our [Discord Server](https://discord.gg/nnMnz8f) and you can find yourself on our [http://townyoasis.xyz:4044/](http://townyoasis.xyz:4044/) 
 
 ### Creating Towns
 ***

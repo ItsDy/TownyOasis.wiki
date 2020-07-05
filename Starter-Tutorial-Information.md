@@ -69,6 +69,8 @@ Then you want to put down your chest and place the item you want to sell in that
 
 Congratulations! You created a signshop, now you can stock your shop by putting stuff in the chest!
 
+If you still don't get it, here is a link to a tutorial https://www.youtube.com/watch?v=h-S8l2fYSPM
+
 ### Support
 ***
 To get support, join our discord server and create a ticket in the #support channel or you can go to #community-support. We'll get back to you as soon as we can!

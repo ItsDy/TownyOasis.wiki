@@ -33,6 +33,42 @@ A nation is basically a group of towns with one town set as the capital. Joining
 
 In order to create a nation, your town's bank must have at least $50,000. Execute the command `/n new [nation name]` your town will automatically become the nation's capital and you will be the king. Make sure your nation is named after a real-life country and not a fictional name. You also cannot name your town after union names or alliances (EU, Nato, etc).
 
+### Moneymaking Guide
+***
+The list below is some of the ways you can make money
+
+## Jobs
+To browse the options you have, do `/jobs browse`. Select a job you find most fun because you're going to have to do it for a while! The pain staking jobs like digging, mining, farming and alchemy will earn you some good money. Once you have found three jobs you want do `/job join`.
+
+## /sell
+Yes, this server has /sell. However, there is a catch. The variety of things you can sell is low, you can find the list of the things you can sell below
+
+* bread
+* egg
+* leather
+* iron ingot
+* cooked fish
+* gold ingot
+* paper
+* sugarcane
+* coal
+* diamond
+
+## Signshops
+A way that you can make money is by setting up signshops, that way you don't need to be online when a transaction happens. Signshops have many usages, you can sell/buy stuff, activate redstone and keep Redstone on or off.
+
+To create a basic shop, you will need a sign, redstone and a chest.
+In this example, we're going to create a buy shop (This means you are selling items)
+First off lets create a sign. Place down a sign anywhere, once you have done that you're going to want to type this in (Line by Line)
+[buy]
+Description
+Description
+$10
+
+Then you want to put down your chest and place the item you want to sell in that chest. Only put in the amount you want to sell. After you've done that use your redstone to hit your chest and sign.
+
+Congratulations! You created a signshop, now you can stock your shop by putting stuff in the chest!
+
 ### Support
 ***
 To get support, join our discord server and create a ticket in the #support channel or you can go to #community-support. We'll get back to you as soon as we can!

@@ -40,7 +40,7 @@ In order to create a nation, your town's bank must have at least $50,000. Execut
 The list below is some of the ways you can make money
 
 ## Jobs
-To browse the options you have, do `/jobs browse`. Select a job you find most fun because you're going to have to do it for a while! The pain staking jobs like digging, mining, farming and alchemy will earn you some good money. Once you have found three jobs you want do `/job join`.
+To browse the options you have, do `/jobs browse`. You are able to choose up to three jobs. Find the jobs that you enjoy because you're going to have to do it for a while! The painstaking jobs like digging, mining, farming, and alchemy will earn you some good money. Once you have found the three jobs you want to do, execute the command `/job join [job name]`.
 
 ## /sell
 Yes, this server has /sell. However, there is a catch. The variety of things you can sell is low, you can find the list of the things you can sell below

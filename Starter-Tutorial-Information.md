@@ -42,36 +42,19 @@ The list below is some of the ways you can make money
 ## Jobs
 To browse the options you have, do `/jobs browse`. You are able to choose up to three jobs. Find the jobs that you enjoy because you're going to have to do it for a while! The painstaking jobs like digging, mining, farming, and alchemy will earn you some good money. Once you have found the three jobs you want to do, execute the command `/job join [job name]`.
 
-## /sell
-Yes, this server has /sell. However, there is a catch. The variety of things you can sell is low, you can find the list of the things you can sell below
+## /shop
+You can buy items or sell items in the server's shop. The server's shop is dynamic so any item's value can drop at any time. `/shop`
 
-* bread
-* egg
-* leather
-* iron ingot
-* cooked fish
-* gold ingot
-* paper
-* sugarcane
-* coal
-* diamond
+## Chest Shops
+A way that you can make money is by setting up shops, that way you don't need to be online when a transaction happens.
 
-## Signshops
-A way that you can make money is by setting up signshops, that way you don't need to be online when a transaction happens. Signshops have many usages, you can sell/buy stuff, activate redstone and keep Redstone on or off.
+To create a shop, you will need to do the following steps:
+1. Place a chest on the ground
+2. Hit the chest with the item you want to trade
+3. Type in the price for the item (As prompted) in chat
+4. Fill the chest with the items you wish to sell
 
-To create a basic shop, you will need a sign, redstone and a chest.
-In this example, we're going to create a buy shop (This means you are selling items)
-First off lets create a sign. Place down a sign anywhere, once you have done that you're going to want to type this in (Line by Line)
-[buy]
-Description
-Description
-$10
-
-Then you want to put down your chest and place the item you want to sell in that chest. Only put in the amount you want to sell. After you've done that use your redstone to hit your chest and sign.
-
-Congratulations! You created a signshop, now you can stock your shop by putting stuff in the chest!
-
-If you still don't get it, here is a link to a tutorial https://www.youtube.com/watch?v=h-S8l2fYSPM
+If you still don't get it, here is a link to a tutorial https://www.youtube.com/watch?v=7D9ugMve1E8
 
 ### Support
 ***

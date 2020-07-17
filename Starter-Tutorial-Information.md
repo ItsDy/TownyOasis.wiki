@@ -23,6 +23,8 @@ In order to expand your town chunks execute the command `/t claim`
 
 To add people to your town do `/t add [player]`
 
+You can buy more town blocks by doing `/t buy bonus [n]` each block costs you $1,000
+
 If you would like to learn more about the commands do `/t ?` in game
 
 Towns will be deleted after all members of the town is inactive for 40 days.

@@ -4,3 +4,4 @@ In this server, we have custom quests that can help you generate some revenue. W
 ### Elevators
 This server has the elevator plugin to help players go up and down a floor at ease. To use an elevator simply press shift to go down or press space to go up while standing on the elevator block. The elevator block looks like a shulker. Below you can see the crafting recipe to create an elevator block.
 
+### High-Speed Rails

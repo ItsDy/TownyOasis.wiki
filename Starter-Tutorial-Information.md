@@ -51,7 +51,7 @@ After posting your application, create a ticket and contact a staff member.
 The easiest way to make money is by voting. Every time you vote you earn 5 vote points and $1000. You can find the list of voting sites in [here](https://tinyurl.com/TownyOasisVote) or do /vote in game
 
 ## Jobs
-To browse the options you have, do `/jobs browse`. You are able to choose up to three jobs. Find the jobs that you enjoy because you're going to have to do it for a while! The painstaking jobs like digging, mining, farming, and alchemy will earn you some good money. Once you have found the three jobs you want to do, execute the command `/job join [job name]`.
+To browse the options you have, do `/jobs browse`. You are only allowed to choose one job at the start. To join a job execute the command `/job join [job name]`. You can get more job slots by ranking up. To view the rankup ranks do the command /ranks in game.
 
 ## /shop
 You can buy items or sell items in the server's shop. The server's shop is dynamic so any item's value can drop at any time. `/shop`

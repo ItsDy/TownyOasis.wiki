@@ -39,6 +39,14 @@ In order to create a nation, your town's bank must have at least $50,000. Execut
 ***
 The list below is some of the ways you can make money
 
+## Review the Server!
+Earn $15,000 by filling in this application and posting it over [here](https://www.minecraftforum.net/forums/servers-java-edition/pc-servers/3028076-towny-oasis-1-15-2-towny-earth-map-new-server)
+1. What is your IGN?
+2. Why do you love playing on the server?
+3. Favorite feature?
+
+After posting your application, create a ticket and contact a staff member.
+
 ## Jobs
 To browse the options you have, do `/jobs browse`. You are able to choose up to three jobs. Find the jobs that you enjoy because you're going to have to do it for a while! The painstaking jobs like digging, mining, farming, and alchemy will earn you some good money. Once you have found the three jobs you want to do, execute the command `/job join [job name]`.
 

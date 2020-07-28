@@ -13,6 +13,9 @@ After posting your application, create a ticket and contact a staff member.
 ## Voting
 The easiest way to make money is by voting. Every time you vote you earn 5 vote points and $1000. You can find the list of voting sites in [here](https://tinyurl.com/TownyOasisVote) or do /vote in game
 
+## Referrals
+Invited your friend to the server or is planning to? When they join do /ref [Player Name]. When they accept that you referred them, you and your friend will get $1500
+
 ## Jobs
 To browse the options you have, do `/jobs browse`. You are only allowed to choose one job at the start. To join a job execute the command `/job join [job name]`. You can get more job slots by ranking up. To view the rankup ranks do the command /ranks in game.
 

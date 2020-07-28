@@ -47,6 +47,9 @@ Earn $15,000 by filling in this application and posting it over [here](https://w
 
 After posting your application, create a ticket and contact a staff member.
 
+## Voting
+The easiest way to make money is by voting. Every time you vote you earn 5 vote points and $1000. You can find the list of voting sites in [here](https://tinyurl.com/TownyOasisVote) or do /vote in game
+
 ## Jobs
 To browse the options you have, do `/jobs browse`. You are able to choose up to three jobs. Find the jobs that you enjoy because you're going to have to do it for a while! The painstaking jobs like digging, mining, farming, and alchemy will earn you some good money. Once you have found the three jobs you want to do, execute the command `/job join [job name]`.
 

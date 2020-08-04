@@ -7,8 +7,7 @@ When attacking take note of this:
 * You cannot attack while being in a neutral nation.
 * You can only attack the borders plots.
 * You can only place flags on the surface.
-*
-*
+* There has to be a minimum of 2 players online in the defending town
 
 ## Defending
 ***

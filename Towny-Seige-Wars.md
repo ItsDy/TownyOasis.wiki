@@ -11,11 +11,11 @@ As a mayor, you can declare your town to be peaceful by doing /t toggle peaceful
 ***
 To win a siege for the attacking nation, the siege score must be positive. For the defending town, the siege score must be negative. Sieges last for 3 days and the timer can be found in /t for that town.
 
-## Killing Players
+# Killing Players
 ***
 Killing enemies within a 150 block radius of the siege banner earns 150 siege points. All residents in the nation and allies with a military rank that kills a player will contribute to the score.
 
-## Banner Control
+# Banner Control
 ***
 Gaining banner control for your side contributes to siege points. This will require you to have a military rank. Getting banner control siege points can be done by remaining close to the siege banner for 10 minutes. Once your side has banner control, 10 siege points will be given every 20 seconds. Only 6 players can hold the siege banner at once.
 

@@ -26,12 +26,18 @@ Gaining banner control for your side contributes to siege points. This will requ
 ***
 The attacking town can abandon their attack by placing an all-white banner around the siege banner. You must be king or a general to do this. The defending town will be announced as the winner 24 hours after the flag being placed.
 
-## Surender Town
+## Surrendering a Town
 ***
 The defending town's mayor can surrender their town from the attack by placing an all-white banner around the siege banner. 
 
+## Capturing a Town
+***
+After the siege is won, a king or general can place a colored banner in the wilderness around the town to add the town to their nation. If the capital of a nation is taken, then the next capital will be the largest town in that nation.
 
+## Revolt
+***
+After 7 days of a town being captured by a nation, the town can revolt. This can be done by using /n leave
 
-
-
-
+## Nation Refund
+***
+As a king, if your nation gets deleted for any reason, including the capture of your last town, you will be refunded (75%) of the initial setup cost. This can be claimed using /n refund.

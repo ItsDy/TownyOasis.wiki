@@ -1,17 +1,28 @@
 ## Sieging a Town
 ***
-To siege a town, you'll first need to enemy the town's nation. To do this do /n enemy add [nation]. To initiate a seige place a colored banner in the wilderness near an enemied town. You must be the leader of the nation to start a siege. Starting a siege will cost the attacking nation $150 per town plot the defending town has. While under a siege, neither town can recruit new residents or claim more land.
+To siege a town, you'll first need to enemy the town's nation. To do this do /n enemy add [nation]. To initiate a seige place a colored banner in the wilderness near the enemied town. You must be the leader of the nation to start a siege. Starting a siege will cost the attacking nation $150 per town plot the defending town has. While under a siege, neither town can recruit new residents or claim more land.
 
-When attacking take note of this:
-* You cannot attack a nation that is neutral.
-* You cannot attack while being in a neutral nation.
-* You can only attack the borders plots.
-* You can only place flags on the surface.
-* There has to be a minimum of 2 players online in the defending town
 
-## Defending
+## Peaceful Towns
 ***
-To defend your town, look at the skies for a beacon and make your way to it. Your aim is to remove the coloured banner that is on the surface. Destroying the coloured banner will cancel the enemy's attack.
+As a mayor, you can declare your town to be peaceful by doing /t toggle peaceful. It takes three days for towns to enter Peaceful mode. Peaceful towns can be sieged but are protected from all material siege costs (plunder, and occupier taxes). They cannot enter siege-zones (except within their own town). If they do, they will be affected by 'war allergy'. War Allergy gives you a poison + slow + weakness potion effect.
+
+## Scoring Points
+***
+To win a siege for the attacking nation, the siege score must be positive. For the defending town, the siege score must be negative. Sieges last for 3 days and the timer can be found in /t for that town.
+
+## Killing Players
+***
+Killing enemies within a 150 block radius of the siege banner earns 150 siege points. All residents in the nation and allies with a military rank that kills a player will contribute to the score.
+
+## Banner Control
+***
+Gaining banner control for your side contributes to siege points. This will require you to have a military rank. Getting banner control siege points can be done by remaining close to the siege banner for 10 minutes. Once your side has banner control, 10 siege points will be given every 20 seconds. Only 6 players can hold the siege banner at once.
+
+
+
+
+
 
 
 
